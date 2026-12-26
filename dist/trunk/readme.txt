@@ -38,6 +38,12 @@ Upload and install this Theme the same way you'd install any other Theme.
 # 
 == Changelog ==
 
+## 0.2.3 - 2026-12-26
+Update frame to 0.18.0
+
+### Changed
+- Updated to wp-dev-env-frame#0.18.0
+
 ## 0.2.2 - 2026-08-25
 Hardened frame classMap strip condition
 
